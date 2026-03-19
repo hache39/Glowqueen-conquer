@@ -1,0 +1,50 @@
+@use "../abstracts/variables" as *;
+
+nav {
+  li {
+    font-size: 18px;
+    list-style: none;
+
+    a {
+      font-size: 18px;
+      color: $Darkblue;
+      text-decoration: none;
+      padding: 0px;
+      position: relative;
+
+      &::after {
+        content: "";
+        position: absolute;
+        bottom: 0;
+        right: 0;
+        width: 0;
+        height: 2px;
+        background-color: $Darkblue;
+        transition: width 0.3s ease;
+      }
+
+      &:hover::after {
+        width: 100%;
+      }
+    }
+  }
+}
+
+h1 {
+  font-size: 64px;
+  color: $Darkblue;
+  line-height: 80px;
+}
+
+h3 {
+  font-size: 36px;
+  color: $Darkblue;
+  font-weight: 500;
+}
+
+.hero {
+  font-size: 18px;
+  p {
+    color: $graycolor;
+  }
+}

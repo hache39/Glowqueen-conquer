@@ -1,0 +1,85 @@
+@use "../abstracts/variables" as *;
+
+header {
+  display: flex;
+  align-items: center;
+  position: relative;
+
+  nav {
+    display: flex;
+    ul {
+      display: flex;
+      gap: 56px;
+    }
+  }
+
+  .menu {
+    margin-left: 164px;
+    margin-right: 190px;
+  }
+
+  .busqueda {
+    display: flex;
+    align-items: center;
+    form {
+      display: flex;
+      align-items: center;
+      cursor: pointer;
+
+      input {
+        width: 0;
+        opacity: 0;
+        border: none;
+        outline: none;
+        transition:
+          width 0.3s ease,
+          opacity 0.3s ease;
+      }
+
+      &:focus-within input {
+        width: 200px;
+        opacity: 1;
+      }
+    }
+    .cart-btn {
+      border: none;
+      margin-left: 32px;
+      margin-right: 66px;
+      padding: 0;
+      background-color: transparent;
+      width: 32px;
+      height: 32px;
+      cursor: pointer;
+      transition: transform 0.2s ease;
+
+      &:hover {
+        transform: scale(1.15);
+      }
+    }
+
+    .signin {
+      margin-right: 32px;
+      color: $Darkblue;
+      &:hover {
+        text-decoration: none;
+      }
+    }
+
+    .signup {
+      color: white;
+      text-decoration: none;
+      width: 149px;
+      height: 60px;
+      background-color: $Darkblue;
+      border-radius: 32px;
+      padding: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      &:hover {
+        opacity: 90%;
+      }
+    }
+  }
+}

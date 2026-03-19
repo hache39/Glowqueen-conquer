@@ -1,0 +1,17 @@
+@use "../abstracts/variables" as *;
+
+html * {
+  font-family: $poppins-font;
+}
+
+body {
+  width: 100%;
+  overflow-x: hidden;
+  margin-left: 160px;
+  margin-top: 33px;
+  background-color: white;
+  background-image: linear-gradient(to right, $bgcolor1 70%, $bgcolor2 70%);
+  background-size: 100% 80%;
+  background-repeat: no-repeat;
+  background-position: top;
+}
